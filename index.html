@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOKUR ENGLISH - 5. Sınıf 10.000 Soru</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">TOKUR ENGLISH</div>
+        <div id="user-info" class="hidden">
+            <span id="welcome-text"></span>
+            <button id="logout-btn" class="btn-small">Çıkış Yap</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Giriş / Kayıt Ekranı -->
+        <section id="login-screen" class="card">
+            <h1>TOKUR ENGLISH'e Hoş Geldin</h1>
+            <p>5. Sınıf Müfredatı • 500 Test • 10.000 Zor Soru</p>
+            <input type="text" id="username-input" placeholder="Adını ve Soyadını Yaz..." autocomplete="off">
+            <button id="login-btn" class="btn-primary">Kayıt Ol / Giriş Yap</button>
+        </section>
+
+        <!-- Test Seçim Ekranı -->
+        <section id="dashboard-screen" class="hidden">
+            <div class="stats-bar">
+                <div>Toplam Test: <strong>500</strong></div>
+                <div>Çözülen Soru: <strong id="solved-count">0</strong> / 10000</div>
+                <div>Doğru: <strong id="correct-count" class="text-green">0</strong></div>
+                <div>Yanlış: <strong id="wrong-count" class="text-red">0</strong></div>
+            </div>
+            <h2>Testler (Her testte 20 soru)</h2>
+            <div id="test-grid" class="test-grid"></div>
+        </section>
+
+        <!-- Test Çözme Ekranı -->
+        <section id="quiz-screen" class="hidden">
+            <div class="quiz-header">
+                <button id="back-to-dashboard" class="btn-small">← Testlere Dön</button>
+                <h2 id="current-test-title">Test 1</h2>
+                <span id="test-progress">0 / 20</span>
+            </div>
+            <div id="questions-container"></div>
+        </section>
+    </main>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
